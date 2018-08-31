@@ -1,1 +1,1 @@
-Welcome to the Boiler-protocols wiki!
+![](<a href="http://tinypic.com?ref=30c81no" target="_blank"><img src="http://i66.tinypic.com/30c81no.png" border="0" alt="Image and video hosting by TinyPic"></a>)
