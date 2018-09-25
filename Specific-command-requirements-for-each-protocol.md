@@ -1,4 +1,6 @@
-eBUS
+**### eBUS**
+***
+
 
 Data parameter	Units
 Error code (Otherwise known as fault code)	F.
@@ -24,7 +26,7 @@ Fault 1: Ignition attempt
 Fault 2: Ignition attempt	
 
 
-EMS bus
+**### EMS bus**
 
 
 Data parameter	Units
@@ -50,7 +52,7 @@ Operating time heating	mins
 Burner working time	mins
 
 
-OpenTherm
+**### OpenTherm**
 
 
 
